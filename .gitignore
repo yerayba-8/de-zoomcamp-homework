@@ -1,0 +1,24 @@
+# Secretos y credenciales
+.env
+.env_encoded
+*.json
+!**/package.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos
+*.parquet
+*.csv
+*.csv.gz
+
+# macOS
+.DS_Store
